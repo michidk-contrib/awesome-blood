@@ -640,6 +640,12 @@
       "description": "MongoDB's BSON and Extended JSON, with mapping to your own structs and strict limits for untrusted input."
     },
     {
+      "name": "clot",
+      "category": "Libraries",
+      "url": "https://github.com/michidk/clot",
+      "description": "Adds env-variable fallbacks, config files, validation rules, richer help and dynamic completions for six shells to std.cli."
+    },
+    {
       "name": "discord.blood",
       "category": "Libraries",
       "url": "https://github.com/infinitytmbots/discord.blood",

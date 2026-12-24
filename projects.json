@@ -706,6 +706,12 @@
       "description": "The pure-Blood version of Anomaly's confined, resumable JavaScript interpreter, with a CLI and C library."
     },
     {
+      "name": "Pulse",
+      "category": "Libraries",
+      "url": "https://github.com/michidk/pulse",
+      "description": "A Vulkan-first 3D game engine on bgpu with Rapier physics, a WebGPU build that runs in the browser, and a CLI that lets AI agents drive, inspect and test running games."
+    },
+    {
       "name": "Strata",
       "category": "Libraries",
       "url": "https://github.com/OneNoted/blood-strata",

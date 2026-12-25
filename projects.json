@@ -851,6 +851,12 @@
       "description": "The pure-Blood version of Anomaly's confined, resumable JavaScript interpreter, with a CLI and C library."
     },
     {
+      "name": "Pulse",
+      "category": "Libraries",
+      "url": "https://github.com/michidk/pulse",
+      "description": "A Vulkan-first 3D game engine that draws through bgpu, with Rapier physics and glTF scenes, and a command line that lets coding agents drive, inspect and test a running game. Its examples run in the browser at michidk.github.io/pulse."
+    },
+    {
       "name": "Spatter",
       "category": "Libraries",
       "url": "https://github.com/rvcas/spatter",
